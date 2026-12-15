@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#140e19">
+  <meta name="theme-color" content="#080f23">
   <meta name="description" content="Spin for symbols, upgrade your village, raid rival vaults and complete your Guestbook in Lupin Spin." data-i18n-attr="content:description.index">
   <title data-i18n="title.index">Lupin Spin — A Slot RPG Adventure</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
@@ -30,32 +30,33 @@
     </div>
   </header>
   <main id="main">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="section-label" data-i18n="home.genre">A SLOT RPG</p>
-          <h1><span data-i18n="home.title.first">Every spin starts</span> <span class="hero-accent" data-i18n="home.title.last">an adventure.</span></h1>
-          <p class="hero-intro" data-i18n="home.intro">Collect symbols, build your village, and raid rival vaults. There’s a new world to unlock beyond the reels.</p>
-          <div class="hero-actions">
-            <a class="action" href="features.html"><span data-i18n="action.explore">Explore the game</span><span aria-hidden="true">↗</span></a>
-            <a class="action secondary" href="how-to-play.html"><span data-i18n="action.guide">How to Play</span><span aria-hidden="true">↗</span></a>
-          </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art">
+        <video id="spin-preview" controls muted playsinline preload="none"
+          poster="assets/game/cloud-nine-slot.webp"
+          aria-label="Cloud Nine spin preview" data-i18n-attr="aria-label:clips.cloud-nine">
+          <source media="(min-width: 741px) and (hover: hover) and (pointer: fine)" src="assets/hero_slot.mp4" type="video/mp4">
+          <source src="assets/media/cloud-nine.mp4" type="video/mp4">
+          <a href="assets/media/cloud-nine.mp4" data-i18n="clips.cloud-nine">Cloud Nine spin preview</a>
+        </video>
+        <img class="hero-lupin" src="assets/game/lupin.webp" width="500" height="750" alt="">
+        <button type="button" class="spin-control" aria-controls="spin-preview" hidden>
+          <span class="control-icon" aria-hidden="true"></span>
+          <span class="play-label" data-i18n="clips.watch-spin">Watch the spin</span>
+          <span class="pause-label" data-i18n="clips.pause-spin">Pause spin</span>
+        </button>
+      </div>
+      <div class="wrap hero-copy">
+        <p class="eyebrow" data-i18n="home.genre">Slot RPG Adventure</p>
+        <h1 id="hero-title"><span data-i18n="home.title.first">Spin.</span>
+          <span data-i18n="home.title.next">Raid.</span>
+          <span class="hero-accent" data-i18n="home.title.last">Upgrade.</span>
+        </h1>
+        <p class="hero-intro" data-i18n="home.intro">Join Lupin on a vault raid. Spin for gold, build your village and unlock new worlds.</p>
+        <div class="hero-actions">
+          <a class="action" href="features.html"><span data-i18n="action.explore">Explore the game</span><span aria-hidden="true">→</span></a>
+          <a class="action secondary" href="#gameplay-clips"><span class="control-icon" aria-hidden="true"></span><span data-i18n="clips.watch-more">Watch clips</span></a>
         </div>
-        <figure class="hero-figure">
-          <div class="hero-frame clip-frame" data-clip>
-            <video class="hero-scene" controls playsinline preload="none"
-              src="assets/media/cloud-nine.mp4" poster="assets/game/cloud-nine-slot.webp"
-              aria-label="Cloud Nine spin preview" data-i18n-attr="aria-label:clips.cloud-nine">
-              <a href="assets/media/cloud-nine.mp4" data-i18n="clips.cloud-nine">Cloud Nine spin preview</a>
-            </video>
-            <button class="clip-play hero-play" type="button" data-clip-play hidden>
-              <span class="play-mark" aria-hidden="true"></span>
-              <span data-i18n="clips.watch-spin">Watch the spin</span>
-            </button>
-          </div>
-          <img class="hero-lupin" src="assets/game/lupin.webp" width="500" height="750" alt="">
-          <figcaption><span aria-hidden="true">✦</span> Cloud Nine</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -63,107 +64,127 @@
       <div class="wrap">
         <div class="section-heading">
           <h2 data-i18n="home.loop.title">From the reels to a new world</h2>
-          <a class="text-link" href="how-to-play.html"><span data-i18n="action.guide">How to Play</span> <span aria-hidden="true">↗</span></a>
         </div>
         <ol class="step-list">
-        <li><span class="step-mark" aria-hidden="true">↻</span>
-          <h3 data-i18n="home.step.1.title">Spin</h3>
-          <p data-i18n="home.step.1.desc">Spend energy to collect gold and symbols.</p>
-        </li>
-        <li><span class="step-mark" aria-hidden="true">✦</span>
-          <h3 data-i18n="home.step.2.title">Complete quests</h3>
-          <p data-i18n="home.step.2.desc">Collect the symbols each goal requires.</p>
-        </li>
-        <li><span class="step-mark" aria-hidden="true">↑</span>
-          <h3 data-i18n="home.step.3.title">Upgrade</h3>
-          <p data-i18n="home.step.3.desc">Spend gold on Treas in your village.</p>
-        </li>
-        <li><span class="step-mark" aria-hidden="true">◆</span>
-          <h3 data-i18n="home.step.4.title">Explore</h3>
-          <p data-i18n="home.step.4.desc">Finish the village to unlock a new theme.</p>
-        </li>
+          <li>
+            <img loading="lazy" width="112" height="112" alt="" src="assets/game/gold_icon.webp">
+            <h3 data-i18n="home.step.1.title">Spin</h3>
+            <p data-i18n="home.step.1.desc">Spend energy to collect gold and symbols.</p>
+          </li>
+          <li>
+            <img loading="lazy" width="112" height="112" alt="" src="assets/game/icon_guide03.webp">
+            <h3 data-i18n="home.step.2.title">Complete quests</h3>
+            <p data-i18n="home.step.2.desc">Collect the symbols each goal requires.</p>
+          </li>
+          <li>
+            <img loading="lazy" width="112" height="112" alt="" src="assets/game/hammer.webp">
+            <h3 data-i18n="home.step.3.title">Upgrade</h3>
+            <p data-i18n="home.step.3.desc">Spend gold on Treas in your village.</p>
+          </li>
+          <li>
+            <img loading="lazy" width="112" height="112" alt="" src="assets/game/icon_inventory01.webp">
+            <h3 data-i18n="home.step.4.title">Explore</h3>
+            <p data-i18n="home.step.4.desc">Finish the village to unlock a new theme.</p>
+          </li>
         </ol>
+        <a class="text-link" href="how-to-play.html"><span data-i18n="action.guide">How to Play</span> <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
-    <section class="highlights wrap" id="gameplay-clips">
-      <div class="section-heading">
-        <h2 data-i18n="clips.heading">Lupin Spin in motion</h2>
-        <a class="text-link" href="features.html"><span data-i18n="action.all">See all features</span> <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="clip-grid">
-        <article class="clip-card">
-          <div class="clip-frame clip-village" data-clip>
-            <video controls playsinline preload="none"
-              src="assets/media/village.mp4" poster="assets/media/village.webp" aria-labelledby="clip-village-title">
-              <a href="assets/media/village.mp4" data-i18n="clips.village.play">Play village upgrades clip</a>
-            </video>
-            <button class="clip-play" type="button" aria-label="Play village upgrades clip"
-              data-i18n-attr="aria-label:clips.village.play" data-clip-play hidden>
-              <span class="play-mark" aria-hidden="true"></span>
+    <section class="highlights" id="gameplay-clips" aria-labelledby="clips-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="clips.label">Gameplay</p>
+          <h2 id="clips-title" data-i18n="clips.heading">Lupin Spin in motion</h2>
+        </div>
+        <div class="showcase">
+          <div class="playlist" hidden>
+            <button type="button" aria-controls="scene-raid" aria-pressed="false">
+              <img src="assets/media/raid.webp" alt="" width="112" height="74" loading="lazy">
+              <span data-i18n="clips.raid.title">Vault raid</span>
+              <span class="control-icon" aria-hidden="true"></span>
+            </button>
+            <button type="button" aria-controls="scene-village" aria-pressed="false">
+              <img src="assets/media/village.webp" alt="" width="112" height="74" loading="lazy">
+              <span data-i18n="clips.village.title">Village upgrades</span>
+              <span class="control-icon" aria-hidden="true"></span>
+            </button>
+            <button type="button" aria-controls="scene-card-pack" aria-pressed="false">
+              <img src="assets/media/card-pack.webp" alt="" width="112" height="74" loading="lazy">
+              <span data-i18n="clips.card-pack.title">Card pack reveal</span>
+              <span class="control-icon" aria-hidden="true"></span>
+            </button>
+            <button type="button" aria-controls="scene-team-boss" aria-pressed="false">
+              <img src="assets/media/team-boss.webp" alt="" width="112" height="74" loading="lazy">
+              <span data-i18n="clips.team-boss.title">Team Boss battle</span>
+              <span class="control-icon" aria-hidden="true"></span>
             </button>
           </div>
-          <div class="clip-caption">
-            <h3 id="clip-village-title">
-              <a href="features.html#village"><span data-i18n="clips.village.title">Village upgrades</span> <span class="card-arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p data-i18n="clips.village.desc">See Lupin shape a Treas in the clouds.</p>
-          </div>
-        </article>
-        <article class="clip-card">
-          <div class="clip-frame clip-raid" data-clip>
-            <video controls playsinline preload="none"
-              src="assets/media/raid.mp4" poster="assets/media/raid.webp" aria-labelledby="clip-raid-title">
-              <a href="assets/media/raid.mp4" data-i18n="clips.raid.play">Play vault raid clip</a>
-            </video>
-            <button class="clip-play" type="button" aria-label="Play vault raid clip"
-              data-i18n-attr="aria-label:clips.raid.play" data-clip-play hidden>
-              <span class="play-mark" aria-hidden="true"></span>
-            </button>
-          </div>
-          <div class="clip-caption">
-            <h3 id="clip-raid-title">
-              <a href="features.html#raid"><span data-i18n="clips.raid.title">Vault raid</span> <span class="card-arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p data-i18n="clips.raid.desc">Watch a gold-filled safe burst open.</p>
-          </div>
-        </article>
-        <article class="clip-card">
-          <div class="clip-frame clip-card-pack" data-clip>
-            <video controls playsinline preload="none"
-              src="assets/media/card-pack.mp4" poster="assets/media/card-pack.webp" aria-labelledby="clip-card-pack-title">
-              <a href="assets/media/card-pack.mp4" data-i18n="clips.card-pack.play">Play card pack reveal clip</a>
-            </video>
-            <button class="clip-play" type="button" aria-label="Play card pack reveal clip"
-              data-i18n-attr="aria-label:clips.card-pack.play" data-clip-play hidden>
-              <span class="play-mark" aria-hidden="true"></span>
-            </button>
-          </div>
-          <div class="clip-caption">
-            <h3 id="clip-card-pack-title">
-              <a href="features.html#guestbook"><span data-i18n="clips.card-pack.title">Card pack reveal</span> <span class="card-arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p data-i18n="clips.card-pack.desc">See how a card is revealed when you open a pack.</p>
-          </div>
-        </article>
-        <article class="clip-card">
-          <div class="clip-frame clip-team-boss" data-clip>
-            <video controls playsinline preload="none"
-              src="assets/media/team-boss.mp4" poster="assets/media/team-boss.webp" aria-labelledby="clip-team-boss-title">
-              <a href="assets/media/team-boss.mp4" data-i18n="clips.team-boss.play">Play team boss battle clip</a>
-            </video>
-            <button class="clip-play" type="button" aria-label="Play team boss battle clip"
-              data-i18n-attr="aria-label:clips.team-boss.play" data-clip-play hidden>
-              <span class="play-mark" aria-hidden="true"></span>
-            </button>
-          </div>
-          <div class="clip-caption">
-            <h3 id="clip-team-boss-title">
-              <a href="features.html#team"><span data-i18n="clips.team-boss.title">Team Boss battle</span> <span class="card-arrow" aria-hidden="true">↗</span></a>
-            </h3>
-            <p data-i18n="clips.team-boss.desc">See a spin turn into a strike against the Frost Golem.</p>
-          </div>
-        </article>
+          <article id="scene-raid">
+            <div class="player">
+              <video controls playsinline preload="none" src="assets/media/raid.mp4"
+                poster="assets/media/raid.webp" aria-labelledby="raid-title">
+                <a href="assets/media/raid.mp4" data-i18n="clips.raid.play">Play vault raid clip</a>
+              </video>
+              <button type="button" class="play-scene" aria-label="Play vault raid clip"
+                data-i18n-attr="aria-label:clips.raid.play" hidden>
+                <span class="control-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="caption">
+              <h3 id="raid-title"><a href="features.html#raid"><span data-i18n="clips.raid.title">Vault raid</span> <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="clips.raid.desc">Watch a gold-filled safe burst open.</p>
+            </div>
+          </article>
+          <article id="scene-village">
+            <div class="player">
+              <video controls playsinline preload="none" src="assets/media/village.mp4"
+                poster="assets/media/village.webp" aria-labelledby="village-title">
+                <a href="assets/media/village.mp4" data-i18n="clips.village.play">Play village upgrades clip</a>
+              </video>
+              <button type="button" class="play-scene" aria-label="Play village upgrades clip"
+                data-i18n-attr="aria-label:clips.village.play" hidden>
+                <span class="control-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="caption">
+              <h3 id="village-title"><a href="features.html#village"><span data-i18n="clips.village.title">Village upgrades</span> <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="clips.village.desc">See Lupin shape a Treas in the clouds.</p>
+            </div>
+          </article>
+          <article id="scene-card-pack">
+            <div class="player">
+              <video controls playsinline preload="none" src="assets/media/card-pack.mp4"
+                poster="assets/media/card-pack.webp" aria-labelledby="card-pack-title">
+                <a href="assets/media/card-pack.mp4" data-i18n="clips.card-pack.play">Play card pack reveal clip</a>
+              </video>
+              <button type="button" class="play-scene" aria-label="Play card pack reveal clip"
+                data-i18n-attr="aria-label:clips.card-pack.play" hidden>
+                <span class="control-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="caption">
+              <h3 id="card-pack-title"><a href="features.html#guestbook"><span data-i18n="clips.card-pack.title">Card pack reveal</span> <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="clips.card-pack.desc">See how a card is revealed when you open a pack.</p>
+            </div>
+          </article>
+          <article id="scene-team-boss">
+            <div class="player">
+              <video controls playsinline preload="none" src="assets/media/team-boss.mp4"
+                poster="assets/media/team-boss.webp" aria-labelledby="team-boss-title">
+                <a href="assets/media/team-boss.mp4" data-i18n="clips.team-boss.play">Play team boss battle clip</a>
+              </video>
+              <button type="button" class="play-scene" aria-label="Play team boss battle clip"
+                data-i18n-attr="aria-label:clips.team-boss.play" hidden>
+                <span class="control-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="caption">
+              <h3 id="team-boss-title"><a href="features.html#team"><span data-i18n="clips.team-boss.title">Team Boss battle</span> <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="clips.team-boss.desc">See a spin turn into a strike against the Frost Golem.</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -171,7 +192,8 @@
       <div class="wrap">
         <div class="section-heading">
           <div>
-            <h2 data-i18n="home.worlds.title">A new world at every stage</h2>
+            <p class="eyebrow" data-i18n="worlds.label">Worlds</p>
+            <h2 data-i18n="home.worlds.title">Beyond the reels</h2>
             <p data-i18n="home.worlds.desc">Each new theme brings its own reels, Treas, and characters to collect.</p>
           </div>
         </div>
