@@ -1,0 +1,3 @@
+exclude:
+  - lupin_page/
+  - assets/lp_burst.mp4
