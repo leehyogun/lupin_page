@@ -294,57 +294,117 @@ a.screen-reader-text:focus {
 .step-list p { margin-top: .5rem; color: var(--muted); font-size: .9rem; line-height: 1.48; }
 
 .highlights { padding-block: clamp(3.75rem, 6.5vw, 6rem); }
-.feature-grid {
+.clip-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.9rem, 2.4vw, 1.65rem);
 }
-.feature-card {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
+.clip-card {
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: .9rem;
+  border-radius: 1rem;
   background: var(--panel);
 }
-.feature-card:hover { border-color: #c2976d; }
-.feature-art {
-  position: relative;
+.clip-frame { position: relative; }
+.clip-card .clip-frame {
   display: grid;
-  place-items: center;
-  aspect-ratio: 1.36;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
+  background: var(--panel);
   border-bottom: 1px solid var(--line);
 }
-.feature-art img { width: 67%; height: 88%; object-fit: contain; filter: drop-shadow(0 10px 11px #09071370); }
-.village-art {
-  background: radial-gradient(ellipse, #7d6263, #412549 57%, #251a31);
+.clip-card video {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: cover;
 }
-.raid-art {
-  background: linear-gradient(#4d2a5930, #1f102f9e), #432959 url("game/vault-room.webp") center 53% / cover;
+.clip-card video:focus-visible, .hero-scene:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -4px;
 }
-.boss-art {
-  background: linear-gradient(#37264918, #1c162c66), #2d2c55 url("game/frost-arena.webp") center / cover;
+.clip-card .clip-card-pack {
+  background: radial-gradient(ellipse, #4d2c54, #251b33 72%);
 }
-.guest-art { background: radial-gradient(ellipse, #845a6d, #4f2a58 60%, #2a1a34); }
-.guest-art img {
+.clip-card-pack::before {
+  content: "";
   position: absolute;
-  width: 42%;
-  height: 74%;
-  padding: 4px;
-  border: 1px solid #d5a66e;
-  border-radius: .65rem;
-  background: linear-gradient(140deg, #654070, #261637);
-  object-fit: contain;
+  inset: 0;
+  background: url("game/guest-one.webp") 9% center / 22% auto no-repeat,
+    url("game/guest-three.webp") 91% center / 22% auto no-repeat;
+  opacity: .32;
+  pointer-events: none;
 }
-.guest-art img:first-child { transform: translateX(-47%) rotate(-14deg); }
-.guest-art img:nth-child(2) { transform: translateX(47%) rotate(14deg); }
-.guest-art img:last-child { transform: translateY(-4%); }
-.feature-caption { position: relative; flex: 1; padding: 1rem 1.05rem 1.25rem; }
-.feature-caption h3 { padding-right: 1rem; font-size: 1.25rem; }
-.feature-caption p { margin-top: .55rem; color: var(--muted); font-size: .88rem; line-height: 1.45; }
-.card-arrow { position: absolute; top: .92rem; right: .86rem; color: var(--gold); }
+.clip-card .clip-team-boss {
+  background: linear-gradient(#251b3330, #251b3360), url("game/frost-arena.webp") center / cover;
+}
+.clip-card-pack video, .clip-team-boss video { position: relative; object-fit: contain; }
+.clip-play {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  padding: 0;
+  translate: -50% -50%;
+  border: 1px solid #fff0d4b3;
+  border-radius: 50%;
+  background: #1b1023e8;
+  color: #fff4df;
+  box-shadow: 0 0 0 .35rem #160d1e42, 0 .42rem 1.25rem #0f0819b3;
+  cursor: pointer;
+}
+.clip-play[hidden] { display: none; }
+.clip-play:hover, .clip-play:focus-visible {
+  background: var(--gold);
+  color: #22162b;
+}
+.play-mark {
+  width: 0;
+  height: 0;
+  margin-left: .15rem;
+  border-top: .43rem solid transparent;
+  border-bottom: .43rem solid transparent;
+  border-left: .74rem solid currentColor;
+}
+.clip-play.hero-play {
+  top: auto;
+  right: auto;
+  bottom: 1.45rem;
+  left: 1.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  width: auto;
+  height: auto;
+  min-height: 2.75rem;
+  padding: .52rem .78rem;
+  translate: none;
+  border-radius: .5rem;
+  font-size: .83rem;
+  font-weight: 750;
+}
+.clip-play.hero-play[hidden] { display: none; }
+.hero-figure:has(.has-played) .hero-lupin { visibility: hidden; }
+.hero-figure:has(.has-played) figcaption {
+  bottom: -1.35rem;
+  pointer-events: none;
+}
+.clip-caption { padding: 1.03rem 1.15rem 1.2rem; }
+.clip-caption h3 { font-size: clamp(1.15rem, 2.4vw, 1.62rem); }
+.clip-caption h3 a {
+  display: flex;
+  justify-content: space-between;
+  gap: .75rem;
+}
+.clip-caption h3 a:hover { color: var(--gold); }
+.clip-caption p { margin-top: .45rem; color: var(--muted); font-size: .92rem; }
+.card-arrow { color: var(--gold); }
 
 .worlds {
   padding-block: clamp(3.3rem, 5vw, 5rem);
@@ -429,6 +489,7 @@ a.screen-reader-text:focus {
   margin-top: .62rem;
 }
 .note { margin-block: 1.5rem; color: var(--muted); }
+.detail-actions { display: flex; flex-wrap: wrap; gap: .66rem; }
 .guide-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(14rem, .4fr);
@@ -493,8 +554,6 @@ a.screen-reader-text:focus {
 @media (max-width: 1020px) {
   .hero-grid { min-height: 31rem; }
   .step-list li { padding-inline: .85rem; }
-  .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .feature-art { aspect-ratio: 1.65; }
 }
 
 @media (max-width: 740px) {
@@ -508,6 +567,7 @@ a.screen-reader-text:focus {
   :lang(ko) .hero h1 { font-size: clamp(2.35rem, 8.15vw, 4rem); }
   .hero-intro { margin-top: 1rem; }
   .hero-actions { margin-top: 1.3rem; }
+  .clip-play.hero-play { left: .78rem; bottom: 1rem; }
   .loop { padding-block: 2.25rem; }
   .step-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .step-list li:nth-child(3) { border-inline-start: 0; }
@@ -518,20 +578,20 @@ a.screen-reader-text:focus {
   .guide-aside img { width: 7rem; }
 }
 
+@media (max-width: 520px) {
+  .clip-grid { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 380px) {
   .wrap { width: calc(100% - 1.5rem); }
   .header-layout { column-gap: .55rem; }
   .primary-nav { font-size: .84rem; }
   .hero-actions { gap: .5rem; }
   .action { padding-inline: .7rem; }
-  .feature-grid { gap: .55rem; }
-  .feature-caption { padding-inline: .65rem; }
-  .feature-caption h3 { font-size: 1.05rem; }
-  .card-arrow { right: .52rem; }
   .world-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .detail-card { grid-template-columns: 3.5rem 1fr; gap: .75rem; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .action, .feature-card, .text-link { transition: background-color .18s, color .18s, border-color .18s; }
+  .action, .clip-play, .text-link { transition: background-color .18s, color .18s, border-color .18s; }
 }
