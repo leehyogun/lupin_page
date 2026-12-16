@@ -4,24 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080f23">
-  <meta name="description" content="Spin for symbols, upgrade your village, raid rival vaults and complete your Guestbook in Lupin Spin." data-i18n-attr="content:description.index">
-  <title data-i18n="title.index">Lupin Spin — A Slot RPG Adventure</title>
+  <meta name="description" content="DreamDo Games is a game studio and publisher. Our first title is Lupin Spin, a slot RPG adventure." data-i18n-attr="content:description.company">
+  <title data-i18n="title.company">DreamDo Games — Grow together. Play together.</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css">
-  <link rel="preload" as="image" href="assets/game/cloud-nine-slot.webp">
   <script src="assets/js/i18n.js" defer></script>
-  <script src="assets/js/clips.js" defer></script>
 </head>
-<body class="home">
+<body class="company">
   <a href="#main" class="screen-reader-text" data-i18n="a11y.skip">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-layout">
-      <a class="brand" href="index.html">
-        <img src="assets/icon.webp" width="38" height="38" alt="">
-        <span>Lupin Spin</span>
-      </a>
+      <a class="company-mark" href="index.html"><b>DreamDo</b> Games</a>
       <nav class="primary-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.primary">
-        <a href="features.html"><span data-i18n="nav.features">Game Features</span></a> <a href="how-to-play.html"><span data-i18n="nav.how-to-play">How to Play</span></a> <a href="faq.html"><span data-i18n="nav.faq">FAQ</span></a>
+        <a href="#games"><span data-i18n="nav.games">Games</span></a> <a href="#about"><span data-i18n="nav.about">About</span></a> <a href="contact.html"><span data-i18n="nav.contact">Contact</span></a>
       </nav>
       <div class="lang-toggle" role="group" aria-label="Language" data-i18n-attr="aria-label:nav.lang">
         <button type="button" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
@@ -30,207 +25,85 @@
     </div>
   </header>
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-art">
-        <video id="spin-preview" controls muted playsinline preload="none"
-          poster="assets/game/cloud-nine-slot.webp"
-          aria-label="Cloud Nine spin preview" data-i18n-attr="aria-label:clips.cloud-nine">
-          <source media="(min-width: 741px) and (hover: hover) and (pointer: fine)" src="assets/hero_slot.mp4" type="video/mp4">
-          <source src="assets/media/cloud-nine.mp4" type="video/mp4">
-          <a href="assets/media/cloud-nine.mp4" data-i18n="clips.cloud-nine">Cloud Nine spin preview</a>
-        </video>
-        <img class="hero-lupin" src="assets/game/lupin.webp" width="500" height="750" alt="">
-        <button type="button" class="spin-control" aria-controls="spin-preview" hidden>
-          <span class="control-icon" aria-hidden="true"></span>
-          <span class="play-label" data-i18n="clips.watch-spin">Watch the spin</span>
-          <span class="pause-label" data-i18n="clips.pause-spin">Pause spin</span>
-        </button>
-      </div>
-      <div class="wrap hero-copy">
-        <p class="eyebrow" data-i18n="home.genre">Slot RPG Adventure</p>
-        <h1 id="hero-title"><span data-i18n="home.title.first">Spin.</span>
-          <span data-i18n="home.title.next">Raid.</span>
-          <span class="hero-accent" data-i18n="home.title.last">Upgrade.</span>
-        </h1>
-        <p class="hero-intro" data-i18n="home.intro">Join Lupin on a vault raid. Spin for gold, build your village and unlock new worlds.</p>
-        <div class="hero-actions">
-          <a class="action" href="features.html"><span data-i18n="action.explore">Explore the game</span><span aria-hidden="true">→</span></a>
-          <a class="action secondary" href="#gameplay-clips"><span class="control-icon" aria-hidden="true"></span><span data-i18n="clips.watch-more">Watch clips</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="loop">
-      <div class="wrap">
-        <div class="section-heading">
-          <h2 data-i18n="home.loop.title">From the reels to a new world</h2>
-        </div>
-        <ol class="step-list">
-          <li>
-            <img loading="lazy" width="112" height="112" alt="" src="assets/game/gold_icon.webp">
-            <h3 data-i18n="home.step.1.title">Spin</h3>
-            <p data-i18n="home.step.1.desc">Spend energy to collect gold and symbols.</p>
-          </li>
-          <li>
-            <img loading="lazy" width="112" height="112" alt="" src="assets/game/icon_guide03.webp">
-            <h3 data-i18n="home.step.2.title">Complete quests</h3>
-            <p data-i18n="home.step.2.desc">Collect the symbols each goal requires.</p>
-          </li>
-          <li>
-            <img loading="lazy" width="112" height="112" alt="" src="assets/game/hammer.webp">
-            <h3 data-i18n="home.step.3.title">Upgrade</h3>
-            <p data-i18n="home.step.3.desc">Spend gold on Treas in your village.</p>
-          </li>
-          <li>
-            <img loading="lazy" width="112" height="112" alt="" src="assets/game/icon_inventory01.webp">
-            <h3 data-i18n="home.step.4.title">Explore</h3>
-            <p data-i18n="home.step.4.desc">Finish the village to unlock a new theme.</p>
-          </li>
-        </ol>
-        <a class="text-link" href="how-to-play.html"><span data-i18n="action.guide">How to Play</span> <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <section class="highlights" id="gameplay-clips" aria-labelledby="clips-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="clips.label">Gameplay</p>
-          <h2 id="clips-title" data-i18n="clips.heading">Lupin Spin in motion</h2>
-        </div>
-        <div class="showcase">
-          <div class="playlist" hidden>
-            <button type="button" aria-controls="scene-raid" aria-pressed="false">
-              <img src="assets/media/raid.webp" alt="" width="112" height="74" loading="lazy">
-              <span data-i18n="clips.raid.title">Vault raid</span>
-              <span class="control-icon" aria-hidden="true"></span>
-            </button>
-            <button type="button" aria-controls="scene-village" aria-pressed="false">
-              <img src="assets/media/village.webp" alt="" width="112" height="74" loading="lazy">
-              <span data-i18n="clips.village.title">Village upgrades</span>
-              <span class="control-icon" aria-hidden="true"></span>
-            </button>
-            <button type="button" aria-controls="scene-card-pack" aria-pressed="false">
-              <img src="assets/media/card-pack.webp" alt="" width="112" height="74" loading="lazy">
-              <span data-i18n="clips.card-pack.title">Card pack reveal</span>
-              <span class="control-icon" aria-hidden="true"></span>
-            </button>
-            <button type="button" aria-controls="scene-team-boss" aria-pressed="false">
-              <img src="assets/media/team-boss.webp" alt="" width="112" height="74" loading="lazy">
-              <span data-i18n="clips.team-boss.title">Team Boss battle</span>
-              <span class="control-icon" aria-hidden="true"></span>
-            </button>
-          </div>
-          <article id="scene-raid">
-            <div class="player">
-              <video controls playsinline preload="none" src="assets/media/raid.mp4"
-                poster="assets/media/raid.webp" aria-labelledby="raid-title">
-                <a href="assets/media/raid.mp4" data-i18n="clips.raid.play">Play vault raid clip</a>
-              </video>
-              <button type="button" class="play-scene" aria-label="Play vault raid clip"
-                data-i18n-attr="aria-label:clips.raid.play" hidden>
-                <span class="control-icon" aria-hidden="true"></span>
-              </button>
-            </div>
-            <div class="caption">
-              <h3 id="raid-title"><a href="features.html#raid"><span data-i18n="clips.raid.title">Vault raid</span> <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="clips.raid.desc">Watch a gold-filled safe burst open.</p>
-            </div>
-          </article>
-          <article id="scene-village">
-            <div class="player">
-              <video controls playsinline preload="none" src="assets/media/village.mp4"
-                poster="assets/media/village.webp" aria-labelledby="village-title">
-                <a href="assets/media/village.mp4" data-i18n="clips.village.play">Play village upgrades clip</a>
-              </video>
-              <button type="button" class="play-scene" aria-label="Play village upgrades clip"
-                data-i18n-attr="aria-label:clips.village.play" hidden>
-                <span class="control-icon" aria-hidden="true"></span>
-              </button>
-            </div>
-            <div class="caption">
-              <h3 id="village-title"><a href="features.html#village"><span data-i18n="clips.village.title">Village upgrades</span> <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="clips.village.desc">See Lupin shape a Treas in the clouds.</p>
-            </div>
-          </article>
-          <article id="scene-card-pack">
-            <div class="player">
-              <video controls playsinline preload="none" src="assets/media/card-pack.mp4"
-                poster="assets/media/card-pack.webp" aria-labelledby="card-pack-title">
-                <a href="assets/media/card-pack.mp4" data-i18n="clips.card-pack.play">Play card pack reveal clip</a>
-              </video>
-              <button type="button" class="play-scene" aria-label="Play card pack reveal clip"
-                data-i18n-attr="aria-label:clips.card-pack.play" hidden>
-                <span class="control-icon" aria-hidden="true"></span>
-              </button>
-            </div>
-            <div class="caption">
-              <h3 id="card-pack-title"><a href="features.html#guestbook"><span data-i18n="clips.card-pack.title">Card pack reveal</span> <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="clips.card-pack.desc">See how a card is revealed when you open a pack.</p>
-            </div>
-          </article>
-          <article id="scene-team-boss">
-            <div class="player">
-              <video controls playsinline preload="none" src="assets/media/team-boss.mp4"
-                poster="assets/media/team-boss.webp" aria-labelledby="team-boss-title">
-                <a href="assets/media/team-boss.mp4" data-i18n="clips.team-boss.play">Play team boss battle clip</a>
-              </video>
-              <button type="button" class="play-scene" aria-label="Play team boss battle clip"
-                data-i18n-attr="aria-label:clips.team-boss.play" hidden>
-                <span class="control-icon" aria-hidden="true"></span>
-              </button>
-            </div>
-            <div class="caption">
-              <h3 id="team-boss-title"><a href="features.html#team"><span data-i18n="clips.team-boss.title">Team Boss battle</span> <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="clips.team-boss.desc">See a spin turn into a strike against the Frost Golem.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="worlds" id="worlds">
-      <div class="wrap">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="worlds.label">Worlds</p>
-            <h2 data-i18n="home.worlds.title">Beyond the reels</h2>
-            <p data-i18n="home.worlds.desc">Each new theme brings its own reels, Treas, and characters to collect.</p>
+    <section class="company-hero" aria-labelledby="company-title">
+      <div class="wrap company-hero-layout">
+        <div class="company-hero-copy">
+          <p class="eyebrow" data-i18n="company.eyebrow">Game studio &amp; publisher</p>
+          <h1 id="company-title">Grow together. <span>Play together.</span></h1>
+          <p class="company-intro" data-i18n="company.intro">DreamDo Games makes games that grow with the people who play them. Our first title is Lupin Spin, a slot RPG adventure.</p>
+          <div class="hero-actions">
+            <a class="action" href="#games"><span data-i18n="company.action.games">See our games</span><span aria-hidden="true">→</span></a>
+            <a class="action secondary" href="contact.html"><span data-i18n="company.action.contact">Contact us</span></a>
           </div>
         </div>
-        <ul class="world-grid">
-        <li>
-          <img src="assets/game/world-cloud_nine.webp" alt="" loading="lazy" width="240" height="240">
-          <span class="world-name" data-i18n="world.cloud_nine">Cloud Nine</span>
-        </li>
-        <li>
-          <img src="assets/game/world-lupine.webp" alt="" loading="lazy" width="240" height="240">
-          <span class="world-name" data-i18n="world.lupine">The Lupine</span>
-        </li>
-        <li>
-          <img src="assets/game/world-arabian.webp" alt="" loading="lazy" width="240" height="240">
-          <span class="world-name" data-i18n="world.arabian">Arabian Nights</span>
-        </li>
-        <li>
-          <img src="assets/game/world-panda.webp" alt="" loading="lazy" width="240" height="240">
-          <span class="world-name" data-i18n="world.panda">Panda Fortune</span>
-        </li>
-        <li>
-          <img src="assets/game/world-dragon.webp" alt="" loading="lazy" width="240" height="240">
-          <span class="world-name" data-i18n="world.dragon">Dragon Fortune</span>
-        </li>
-        </ul>
+        <div class="company-hero-art" aria-hidden="true">
+          <img class="company-hero-scene" src="assets/game/cloud-nine-slot.webp" width="1200" height="675" alt="">
+          <img class="company-hero-lupin" src="assets/game/lupin.webp" width="500" height="750" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="company-section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <div class="company-heading">
+          <p class="eyebrow" data-i18n="company.games.label">Games</p>
+          <h2 id="games-title" data-i18n="company.games.title">Our games</h2>
+        </div>
+        <article class="game-card">
+          <a class="game-card-media" href="lupin-spin/" tabindex="-1" aria-hidden="true">
+            <img src="assets/media/village.webp" width="540" height="354" alt="" loading="lazy">
+          </a>
+          <div class="game-card-body">
+            <div class="game-card-title">
+              <img src="assets/icon.webp" width="56" height="56" alt="">
+              <div>
+                <h3>Lupin Spin</h3>
+                <p class="game-genre" data-i18n="home.genre">Slot RPG Adventure</p>
+              </div>
+            </div>
+            <p data-i18n="company.lupin.desc">Join Lupin on a vault raid. Spin for gold and symbols, upgrade your village, raid rival vaults and complete your Guestbook collections.</p>
+            <ul class="game-worlds" aria-label="Slot themes" data-i18n-attr="aria-label:worlds.label">
+              <li><img src="assets/game/world-cloud_nine.webp" width="300" height="300" alt="Cloud Nine" data-i18n-attr="alt:world.cloud_nine" loading="lazy"></li>
+              <li><img src="assets/game/world-lupine.webp" width="300" height="300" alt="The Lupine" data-i18n-attr="alt:world.lupine" loading="lazy"></li>
+              <li><img src="assets/game/world-arabian.webp" width="300" height="300" alt="Arabian Nights" data-i18n-attr="alt:world.arabian" loading="lazy"></li>
+              <li><img src="assets/game/world-panda.webp" width="300" height="300" alt="Panda Fortune" data-i18n-attr="alt:world.panda" loading="lazy"></li>
+              <li><img src="assets/game/world-dragon.webp" width="300" height="300" alt="Dragon Fortune" data-i18n-attr="alt:world.dragon" loading="lazy"></li>
+            </ul>
+            <a class="action" href="lupin-spin/"><span data-i18n="company.lupin.action">Explore Lupin Spin</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="company-section company-about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div class="company-heading">
+          <p class="eyebrow" data-i18n="company.about.label">About</p>
+          <h2 id="about-title" data-i18n="company.about.title">About DreamDo Games</h2>
+        </div>
+        <div class="about-copy">
+          <p data-i18n="company.about.p1">DreamDo Games is a game studio and publisher. We design games around steady progress, collecting and playing with friends, so every session moves you forward.</p>
+          <p data-i18n="company.about.p2">Lupin Spin is our first title. We are working on more games and will share them here when they are ready.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="company-section company-contact" aria-labelledby="contact-title">
+      <div class="wrap contact-band">
+        <div>
+          <h2 id="contact-title" data-i18n="company.contact.title">Get in touch</h2>
+          <p data-i18n="company.contact.desc">For player support, partnerships and press, email us.</p>
+        </div>
+        <a class="contact-email" href="mailto:contact@dreamdogames.com">contact@dreamdogames.com</a>
       </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-layout">
-      <a class="brand" href="index.html">
-        <img src="assets/icon.webp" width="32" height="32" alt="">
-        <span>Lupin Spin</span>
-      </a>
+      <a class="company-mark" href="index.html"><b>DreamDo</b> Games</a>
       <p>© 2026 DreamDo Games</p>
       <nav aria-label="Support and policies" data-i18n-attr="aria-label:nav.footer">
-        <a href="faq.html"><span data-i18n="nav.faq">FAQ</span></a> <a href="privacy.html"><span data-i18n="nav.privacy">Privacy Policy</span></a> <a href="terms.html"><span data-i18n="nav.terms">Terms of Service</span></a>
+        <a href="contact.html"><span data-i18n="nav.contact">Contact</span></a> <a href="privacy.html"><span data-i18n="nav.privacy">Privacy Policy</span></a> <a href="terms.html"><span data-i18n="nav.terms">Terms of Service</span></a>
       </nav>
     </div>
   </footer>
